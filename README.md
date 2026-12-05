@@ -51,4 +51,4 @@ Any static file server works; there is nothing to install.
 ## Links
 
 - Live deployment: https://pintu544.github.io/fraud-shield/
-- LinkedIn post: TBD — added after posting
+- LinkedIn post: https://www.linkedin.com/feed/update/urn:li:share:7534861681743532032/
